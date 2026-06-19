@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mission Manaana ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=M+PLUS+Rounded+1c:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="preloader" class="overlay active" aria-hidden="false">
+    <div class="loader-card glass-card">
+      <div class="pulse-icon">❤️</div>
+      <h1>Preparing Something Special...</h1>
+      <div class="progress-track">
+        <div id="preload-fill" class="progress-fill"></div>
+      </div>
+      <p>Heartbeats, sparkles, and a little surprise are warming up.</p>
+    </div>
+  </div>
+
+  <div id="background-layer"></div>
+  <div id="stars-layer"></div>
+  <div id="sparkles-layer"></div>
+
+  <header class="topbar glass-card">
+    <div class="brand" id="logo" title="Tap 5 times for a surprise">
+      <div class="logo-mark">M</div>
+      <div>
+        <p class="brand-title">Mission Manaana</p>
+        <p class="brand-subtitle">Premium Smile Experience</p>
+      </div>
+    </div>
+    <div class="header-controls">
+      <button class="icon-button" id="moon-toggle" aria-label="Moon mode">🌙</button>
+      <button class="icon-button active" id="music-toggle" aria-label="Toggle background music">🎵 ON</button>
+    </div>
+  </header>
+
+  <section class="meter-bar glass-card">
+    <div class="meter-label">SMILE METER</div>
+    <div class="meter-track">
+      <div id="smile-fill" class="meter-fill"></div>
+    </div>
+    <p id="meter-text">0% smiles collected</p>
+  </section>
+
+  <section id="quote-panel" class="quote-panel glass-card">
+    <p id="quote-text">Every smile looks prettier.</p>
+  </section>
+
+  <main class="experience-shell">
+    <section id="screen-1" class="screen active">
+      <div class="screen-card glass-card screen-lg">
+        <div class="hero-icon">🥺</div>
+        <h1>Hey Prachi ❤️</h1>
+        <p class="subtitle">I think someone is angry with me... Can I have just one minute?</p>
+        <button class="main-button" id="continue-btn">Continue ❤️</button>
+      </div>
+    </section>
+
+    <section id="screen-2" class="screen">
+      <div class="screen-card glass-card screen-lg">
+        <div class="cat-stage">
+          <div class="cat-card">
+            <div class="cat-ear left"></div>
+            <div class="cat-ear right"></div>
+            <div class="cat-face">
+              <div class="cat-eye left"></div>
+              <div class="cat-eye right"></div>
+              <div class="cat-mouth">🥺</div>
+            </div>
+          </div>
+        </div>
+        <h1>Can I get one chance to make you smile?</h1>
+        <div class="choice-grid">
+          <button class="main-button primary" id="yes-btn">❤️ YES</button>
+          <button class="main-button secondary" id="no-btn">😒 NO</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="screen-success" class="screen">
+      <div class="screen-card glass-card screen-lg">
+        <div class="success-badge">❤️</div>
+        <h1>Yayyyyy!!</h1>
+        <p class="subtitle">Mission Successful<br>Smile Detected 😊</p>
+        <div class="choice-grid">
+          <button class="main-button primary" id="hug-btn">🤗 Hug Accepted</button>
+          <button class="main-button secondary" id="coffee-btn">☕ Coffee Please</button>
+          <button class="main-button ghost" id="still-angry-btn">😒 Still Angry?</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="screen-coffee" class="screen">
+      <div class="screen-card glass-card screen-lg">
+        <div class="coffee-animation">
+          <div class="coffee-cup"></div>
+          <div class="coffee-steam"></div>
+        </div>
+        <h1>Coffee Therapy Activated ☕</h1>
+        <p class="subtitle" id="coffee-status">Loading...</p>
+        <button class="main-button primary" id="coffee-continue-btn">Continue</button>
+      </div>
+    </section>
+
+    <section id="screen-hug" class="screen">
+      <div class="screen-card glass-card screen-lg">
+        <div class="hug-animation">
+          <div class="hug-heart"></div>
+          <div class="hug-arms left"></div>
+          <div class="hug-arms right"></div>
+        </div>
+        <h1>Virtual Hug Successfully Delivered 🤗❤️</h1>
+        <button class="main-button primary" id="hug-continue-btn">Continue</button>
+      </div>
+    </section>
+
+    <section id="screen-memory" class="screen">
+      <div class="screen-card glass-card screen-lg">
+        <div class="section-header">
+          <div>
+            <h1>Memory Lane ❤️</h1>
+            <p class="subtitle">Little moments that make us melt.</p>
+          </div>
+          <button class="icon-button small" id="open-memory-btn">📸</button>
+        </div>
+        <div class="memory-grid" id="memory-cards">
+          <div class="memory-card" data-note="This moon reminded me of your smile.">🌙 Moon</div>
+          <div class="memory-card" data-note="Coffee conversations are my favorite therapy.">☕ Coffee</div>
+          <div class="memory-card" data-note="Your laugh turns every bad joke into gold.">😂 Bad Jokes</div>
+          <div class="memory-card" data-note="Songs playing when I think of you feel extra warm.">🎵 Songs</div>
+          <div class="memory-card" data-note="Every message with you feels like home.">💬 Conversations</div>
+        </div>
+        <div id="memory-detail" class="memory-detail hidden"></div>
+      </div>
+    </section>
+
+    <section id="screen-final" class="screen">
+      <div class="screen-card glass-card screen-lg">
+        <div class="final-icon">❤️</div>
+        <h1>Congratulations</h1>
+        <p class="subtitle">Mission Completed<br>You smiled. That's all I wanted.</p>
+        <div class="choice-grid">
+          <button class="main-button primary" id="accept-btn">😊 Accept</button>
+          <button class="main-button secondary" id="maybe-btn">😂 Maybe</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="screen-letter" class="screen">
+      <div class="screen-card glass-card screen-lg letter-card">
+        <div class="letter-top">💌</div>
+        <h1>If you reached this page...</h1>
+        <p class="letter-text">Thank you for giving me one chance. I hope this website made you smile. Mission Completed ❤️</p>
+        <p class="letter-footer">Made with ❤️ by Gautam</p>
+      </div>
+    </section>
+  </main>
+
+  <div id="popup-bubble" class="popup-bubble hidden"></div>
+  <div id="message-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card glass-card">
+      <p id="modal-text"></p>
+      <button class="main-button primary" id="modal-close-btn">Okay</button>
+    </div>
+  </div>
+
+  <footer class="site-footer glass-card">
+    <p>Made with ❤️ by Gautam</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
